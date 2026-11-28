@@ -126,6 +126,7 @@ livecd/packages:
 	media-gfx/povray
 	media-sound/alsa-utils
 	media-video/mpv
+	gui-apps/sddm
 	net-analyzer/iptraf-ng
 	net-analyzer/nmap
 	net-analyzer/openbsd-netcat
@@ -263,5 +264,4 @@ livecd/packages:
 	sys-process/psmisc
 	www-client/firefox
 	www-client/links
-	x11-misc/sddm
 	x11-wm/fluxbox
