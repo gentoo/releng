@@ -113,9 +113,7 @@ livecd/packages:
 	sys-apps/busybox
 	sys-apps/cciss_vol_status
 	sys-apps/chname
-	sys-apps/coreutils
 	sys-apps/dcfldd
-	sys-apps/diffutils
 	sys-apps/dmidecode
 	sys-apps/dstat
 	sys-apps/ethtool
