@@ -95,7 +95,6 @@ livecd/unmerge:
 	perl-core/PodParser
 	perl-core/Test-Harness
 	sys-apps/debianutils
-	sys-apps/diffutils
 	sys-apps/groff
 	sys-apps/help2man
 	sys-apps/man-db
